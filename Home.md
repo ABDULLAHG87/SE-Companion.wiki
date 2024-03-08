@@ -4,4 +4,4 @@ Building the Tools Page for the SE=Companion
 * Blog Writing and Knowledge Sharing: hashnode.dev, dev.to, Medium
 * storage: google drive, dropbox
 * Web Page Storage: pocket, instapaper
-* Code Challenges: Hankerrank, exercism, leetcode, codewars
+* Code Challenges: Hankerrank, exercism, leetcode, codewars, beecrowd,
